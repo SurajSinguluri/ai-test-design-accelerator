@@ -1,0 +1,17 @@
+streamlit==1.40.0
+pydantic==2.8.2
+python-dotenv==1.0.1
+
+# For future: PDF/DOC parsing and Excel export (you can install when needed)
+pypdf==5.0.0
+python-docx==1.1.0
+pandas==2.2.3
+openpyxl==3.1.5
+
+# For future: LLM calls (pick what you actually use)
+openai==1.57.0
+
+streamlit==1.40.0
+python-dotenv==1.0.1
+requests==2.32.3
+playwright==1.57.0
